@@ -36,7 +36,6 @@ export const arabic: PortfolioContent = {
     { id: "gpu", title: "أنظمة GPU ومراقبة الأداء", description: "تقييم زمن الاستجابة ومعدل المعالجة واستهلاك VRAM، ومراقبة البنية التحتية باستخدام Prometheus وGrafana." },
   ],
   experience: [
-    { id: "al-hada-gdp", role: "مهندسة حاسب – برنامج تطوير الخريجين", organization: "مستشفى القوات المسلحة بالهدا – إدارة الموارد البشرية، قسم التخطيط والتطوير", period: "نوفمبر 2026 — حتى الآن", highlights: [], skills: [] },
     { ...english.experience[0], role: "متدربة تشغيل مراكز بيانات الذكاء الاصطناعي", organization: "الأكاديمية السعودية الرقمية (SDA) وWeCloudData", period: "أغسطس 2026 — أكتوبر 2026",
       highlights: ["نشرت أحمال استدلال للذكاء الاصطناعي بالحاويات باستخدام Docker وKubernetes/k3s وvLLM-Omni.", "قيّمت أداء الاستدلال على GPU من حيث زمن الاستجابة والموثوقية واستهلاك VRAM.", "طبّقت مراقبة البنية التحتية باستخدام Prometheus وGrafana."] },
     { ...english.experience[1], role: "متدربة هندسة روبوتات متكاملة", organization: "Smart Methods — الأساليب الذكية", period: "يونيو 2025 — أغسطس 2025",

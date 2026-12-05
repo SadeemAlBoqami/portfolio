@@ -37,7 +37,6 @@ export const english: PortfolioContent = {
     { id: "gpu", title: "GPU Systems & Observability", description: "Evaluating latency, throughput, and VRAM utilization with infrastructure monitoring in Prometheus and Grafana." },
   ],
   experience: [
-    { id: "al-hada-gdp", role: "GDP Trainee – Computer Engineer", organization: "Armed Forces Hospital at Al Hada – Human Resources, Planning & Development Department", period: "Nov 2026 — Present", highlights: [], skills: [] },
     { id: "sda", role: "AI Data Center Operations Trainee", organization: "Saudi Digital Academy (SDA) & WeCloudData", period: "Aug 2026 — Oct 2026",
       highlights: ["Deployed containerized AI inference workloads using Docker, Kubernetes/k3s, and vLLM-Omni.", "Benchmarked GPU inference latency, reliability, and VRAM utilization.", "Implemented infrastructure observability using Prometheus and Grafana."],
       skills: ["Docker", "Kubernetes / k3s", "vLLM-Omni", "Prometheus", "Grafana"] },
